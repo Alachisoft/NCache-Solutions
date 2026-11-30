@@ -1,3 +1,4 @@
+<!-- Services use this health check to report whether their NCache dependency is available. -->
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>

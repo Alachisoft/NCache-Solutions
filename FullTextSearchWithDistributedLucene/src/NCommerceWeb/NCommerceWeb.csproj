@@ -1,3 +1,4 @@
+<!-- The storefront lets users search the product index and narrow results by category. -->
 <Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>

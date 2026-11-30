@@ -1,4 +1,5 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+﻿<!-- These tests exercise event subscription registration and removal in the in-memory subscription manager. -->
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>    
     <TargetFramework>netstandard2.0</TargetFramework>

@@ -1,3 +1,4 @@
+<!-- This is a placeholder for a RabbitMQ command transport. The event transport lives in EventBusRabbitMQ. -->
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>

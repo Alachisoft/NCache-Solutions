@@ -1,3 +1,4 @@
+<!-- Services exchange integration events through NCache Pub/Sub using a shared cache connection. -->
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>

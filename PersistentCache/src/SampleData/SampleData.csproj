@@ -1,3 +1,4 @@
+<!-- Customer, Order, and Product are the example payloads used by the persistence sample. -->
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>

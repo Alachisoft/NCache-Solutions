@@ -1,3 +1,4 @@
+<!-- These tests exercise mobile view models and shopping services using test doubles. -->
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>

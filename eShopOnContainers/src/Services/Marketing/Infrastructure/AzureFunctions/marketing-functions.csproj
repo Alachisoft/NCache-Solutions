@@ -1,3 +1,4 @@
+<!-- MarketingDetailsHttpTrigger defines the HTTP binding in function.json and its handler in run.csx. -->
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net461</TargetFramework>

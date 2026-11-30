@@ -1,3 +1,4 @@
+<!-- The XML repository lets application instances share ASP.NET Core data protection keys through NCache. -->
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
