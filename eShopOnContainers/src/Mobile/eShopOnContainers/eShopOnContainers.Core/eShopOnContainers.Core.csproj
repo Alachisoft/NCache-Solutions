@@ -1,3 +1,4 @@
+<!-- The mobile clients share their views, view models, and shopping services here. -->
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>

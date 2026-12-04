@@ -1,3 +1,4 @@
+<!-- WebhooksReceivedController is the receiving endpoint for webhook notifications sent by the sample. -->
 <Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
